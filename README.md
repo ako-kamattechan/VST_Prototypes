@@ -1,8 +1,8 @@
 # Free VST3 Collection
 
-Windows x64 • 17 plugins
+Windows x64 • 31 plugins
 
-[Download all 17 plugins and screenshots](https://github.com/ako-kamattechan/VST_Prototypes/archive/refs/heads/main.zip)
+[Download all 31 plugins and screenshots](https://github.com/ako-kamattechan/VST_Prototypes/archive/refs/heads/main.zip)
 
 ## Installation
 
@@ -10,8 +10,98 @@ Windows x64 • 17 plugins
 2. Copy the complete `.vst3` folders you want to `C:\Program Files\Common Files\VST3`. Keep each Contents folder intact.
 3. Rescan plugins in your DAW. Load Blanchet Action as a MIDI instrument.
 
-Chorus, Flanger and Phasum use the Microsoft Edge WebView2 Runtime.
+Afterglow Research, Chorus, Flanger and Phasum use the Microsoft Edge WebView2 Runtime.
 Open Gallery.html locally to browse the screenshots offline.
+
+## Finding the plugins
+
+Aura appears as **Cashmere**. For resonance suppression, choose **Resonance**. Resonator is a separate effect that adds ringing tones.
+
+The Dev, Lab and Research names match the development editions in the DAW. These are Windows x64 release builds. Afterglow Dev is the original reverb. Afterglow Lab and Afterglow Research are based on Afterglow 2.
+
+## Spectral Vocalizer
+
+Insert on a synth or other carrier. Send a vocal to the plugin sidechain and enable that input in your DAW. The vocal shapes the carrier. Without the sidechain the default patch can be silent.
+
+![Spectral Vocalizer interface](Screenshots/Spectral%20Vocalizer.png)
+
+## Spectral Vocalizer Dev
+
+A separate Spectral Vocalizer edition with a different plugin ID. Use the same routing with a carrier on the main input and a voice on the sidechain.
+
+![Spectral Vocalizer Dev interface](Screenshots/Spectral%20Vocalizer%20Dev.png)
+
+## Resonance
+
+Tame narrow peaks with a spectral resonance suppressor. Focus the reduction on harsh frequency ranges and watch the spectrum as it works.
+
+![Resonance interface](Screenshots/Resonance.png)
+
+## Resonance Equalizer
+
+Shape individual frequency ranges with up to 24 EQ bands and a live spectrum display.
+
+![Resonance Equalizer interface](Screenshots/Resonance%20Equalizer.png)
+
+## Afterglow Dev
+
+The original Afterglow reverb. Adjust early reflections and the tail to move a sound closer or farther away.
+
+![Afterglow Dev interface](Screenshots/Afterglow%20Dev.png)
+
+## Afterglow Lab
+
+The Afterglow 2 development edition. Explore the stereo reverb network, change its internal structure and freeze the tail.
+
+![Afterglow Lab interface](Screenshots/Afterglow%20Lab.png)
+
+## Afterglow Research
+
+An experimental version of Afterglow 2 with six macros, modulation routing and dynamics for the wet signal.
+
+![Afterglow Research interface](Screenshots/Afterglow%20Research.png)
+
+## Cashmere
+
+Aura’s phaser. Sweep the notches with an oscillator or follow the input envelope for a response that changes with your playing.
+
+![Cashmere interface](Screenshots/Cashmere.png)
+
+## EchoWeave Dev
+
+Create rhythmic echoes with adjustable delay time, feedback and tone. Watch the repeats in the echo display.
+
+![EchoWeave Dev interface](Screenshots/EchoWeave%20Dev.png)
+
+## Fractalyze Dev
+
+Spread a sound across the stereo field with a modulated chorus. Adjust motion, feedback and tone to shape the texture.
+
+![Fractalyze Dev interface](Screenshots/Fractalyze%20Dev.png)
+
+## Hyperpoint
+
+A separate chorus built on the Fractalyze engine. Use Branch and Fracture to vary the pattern of delayed voices.
+
+![Hyperpoint interface](Screenshots/Hyperpoint.png)
+
+## Hyperstart
+
+Draw a volume curve and trigger it from the transport or sidechain to create pumping, rhythmic gates and ducking.
+
+![Hyperstart interface](Screenshots/Hyperstart.png)
+
+## EDM Multiband Compressor
+
+Control dynamics in separate frequency bands so the bass and upper frequencies can respond differently.
+
+![EDM Multiband Compressor interface](Screenshots/EDM%20Multiband%20Compressor.png)
+
+## Similarity Delay
+
+Recall earlier sounds that resemble the current input. Repeated words and drum hits can bring back related fragments.
+
+![Similarity Delay interface](Screenshots/Similarity%20Delay.png)
 
 ## Analyzer
 
