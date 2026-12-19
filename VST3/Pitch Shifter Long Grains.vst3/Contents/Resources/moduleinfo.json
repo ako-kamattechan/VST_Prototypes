@@ -1,0 +1,46 @@
+{
+  "Name": "Pitch Shifter Long Grains",
+  "Version": "0.8.1",
+  "Factory Info": {
+    "Vendor": "Hyperphase Audio",
+    "URL": "https://hyperphase.com.mx/",
+    "E-Mail": "ako@hyperphase.com.mx",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4175726150744C67",
+      "Category": "Audio Module Class",
+      "Name": "Pitch Shifter Long Grains",
+      "Vendor": "Hyperphase Audio",
+      "Version": "0.8.1",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4175726150744C67",
+      "Category": "Component Controller Class",
+      "Name": "Pitch Shifter Long Grains",
+      "Vendor": "Hyperphase Audio",
+      "Version": "0.8.1",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

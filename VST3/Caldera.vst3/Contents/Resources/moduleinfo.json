@@ -1,0 +1,48 @@
+{
+  "Name": "Caldera",
+  "Version": "0.1.0",
+  "Factory Info": {
+    "Vendor": "Caldera Audio",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB436C6461436C6472",
+      "Category": "Audio Module Class",
+      "Name": "Caldera",
+      "Vendor": "Caldera Audio",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Filter",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD436C6461436C6472",
+      "Category": "Component Controller Class",
+      "Name": "Caldera",
+      "Vendor": "Caldera Audio",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Filter",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

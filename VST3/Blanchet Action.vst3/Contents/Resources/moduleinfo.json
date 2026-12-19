@@ -1,0 +1,48 @@
+{
+  "Name": "Blanchet Action",
+  "Version": "0.4.0",
+  "Factory Info": {
+    "Vendor": "Sentinel",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB536E746C426C6368",
+      "Category": "Audio Module Class",
+      "Name": "Blanchet Action",
+      "Vendor": "Sentinel",
+      "Version": "0.4.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD536E746C426C6368",
+      "Category": "Component Controller Class",
+      "Name": "Blanchet Action",
+      "Vendor": "Sentinel",
+      "Version": "0.4.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

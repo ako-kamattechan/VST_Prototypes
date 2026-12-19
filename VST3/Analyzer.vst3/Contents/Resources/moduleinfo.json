@@ -1,0 +1,48 @@
+{
+  "Name": "Analyzer",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "yourcompany",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB48706161416E6C7A",
+      "Category": "Audio Module Class",
+      "Name": "Analyzer",
+      "Vendor": "yourcompany",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Analyzer",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD48706161416E6C7A",
+      "Category": "Component Controller Class",
+      "Name": "Analyzer",
+      "Vendor": "yourcompany",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Analyzer",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

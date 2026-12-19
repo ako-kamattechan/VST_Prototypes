@@ -1,0 +1,48 @@
+{
+  "Name": "Phasum",
+  "Version": "1.0.1",
+  "Factory Info": {
+    "Vendor": "Phasum Audio",
+    "URL": "",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB5068736D50687331",
+      "Category": "Audio Module Class",
+      "Name": "Phasum",
+      "Vendor": "Phasum Audio",
+      "Version": "1.0.1",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD5068736D50687331",
+      "Category": "Component Controller Class",
+      "Name": "Phasum",
+      "Vendor": "Phasum Audio",
+      "Version": "1.0.1",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
